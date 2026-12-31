@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120">
+  <defs>
+    <!-- Linear gradients to fade the horizontal rule line to both transparent ends -->
+    <linearGradient id="fadeLeft" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F1AB3E" stop-opacity="0"/>
+      <stop offset="70%" stop-color="#F1AB3E" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#F1AB3E" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="fadeRight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F1AB3E" stop-opacity="1"/>
+      <stop offset="30%" stop-color="#F1AB3E" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#F1AB3E" stop-opacity="0"/>
+    </linearGradient>
+    
+    <!-- Reusable Paisley / Boteh motif pointing inward towards center (defined facing left towards center) -->
+    <!-- Center of boteh placed relative to origin (0, 60) -->
+    <g id="kashmiriPaisley">
+      <!-- Outer elegant boteh tear-drop curving upward/inward -->
+      <path d="M 0,22 
+               C -24,22 -44,3 -44,-20 
+               C -44,-42 -22,-52 0,-44 
+               C 16,-38 28,-22 28,2 
+               C 28,14 18,22 0,22 Z" 
+            transform="scale(1, -1)" fill="none" stroke="#F1AB3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </defs>
+
+  <g id="dividerOrnament" fill="none" stroke="#F1AB3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    
+    <!-- Horizontal dividing rule lines with smooth fade-out -->
+    <!-- Left line running from x=30 to x=360 -->
+    <line x1="30" y1="60" x2="360" y2="60" stroke="url(#fadeLeft)"/>
+    <!-- Right line running from x=840 to x=1170 -->
+    <line x1="840" y1="60" x2="1170" y2="60" stroke="url(#fadeRight)"/>
+
+    <!-- Left delicate accent dots and finials on rule line -->
+    <circle cx="360" cy="60" r="2.5" fill="#F1AB3E" stroke="none"/>
+    <circle cx="380" cy="60" r="1.5" fill="#F1AB3E" stroke="none"/>
+    
+    <!-- Right delicate accent dots and finials on rule line -->
+    <circle cx="840" cy="60" r="2.5" fill="#F1AB3E" stroke="none"/>
+    <circle cx="820" cy="60" r="1.5" fill="#F1AB3E" stroke="none"/>
+
+    <!-- ==================== LEFT PAISLEY (BOTEH) & FILIGREE ==================== -->
+    <g id="leftPaisleyGroup" transform="translate(450, 60)">
+      <!-- Outer flourish connects rule line smoothly to paisley -->
+      <path d="M -90,0 C -60,0 -50,-8 -35,-8 C -20,-8 -12,0 0,0"/>
+      <path d="M -90,0 C -60,0 -50,8 -35,8 C -20,8 -12,0 0,0"/>
+      
+      <!-- Small flanking leaf buds along connector -->
+      <path d="M -55,-4 C -50,-12 -38,-12 -38,-4"/>
+      <path d="M -55,4 C -50,12 -38,12 -38,4"/>
+      <circle cx="-35" cy="0" r="2" fill="#F1AB3E" stroke="none"/>
+
+      <!-- Classic Kashmiri Boteh (Paisley) Body -->
+      <!-- Base bulbous at left (around -24), tapering and curling hook at top-right (around 24, -28) -->
+      <path d="M -22,12 
+               C -36,6 -40,-12 -34,-24 
+               C -28,-36 -12,-40 6,-32 
+               C 22,-24 38,-6 40,10 
+               C 42,24 30,34 16,35 
+               C 4,36 -12,28 -18,18 
+               C -22,12 -22,2 -16,-4 
+               C -10,-10 -2,-8 2,-2 
+               C 5,4 2,10 -3,11"/>
+
+      <!-- Inner Paisley Filigree / Floral Infill (Carved wood motif) -->
+      <!-- Inner echoing curl -->
+      <path d="M -16,4 C -22,-6 -14,-22 2,-22 C 16,-22 24,-10 26,4 C 28,15 20,22 10,23 C 2,24 -6,18 -8,11"/>
+      
+      <!-- Inner decorative flower / rosette seeds -->
+      <circle cx="8" cy="4" r="2.5" fill="#F1AB3E" stroke="none"/>
+      <circle cx="16" cy="-8" r="2" fill="#F1AB3E" stroke="none"/>
+      <circle cx="4" cy="-12" r="1.8" fill="#F1AB3E" stroke="none"/>
+      <circle cx="-6" cy="-10" r="1.5" fill="#F1AB3E" stroke="none"/>
+      <circle cx="21" cy="14" r="1.8" fill="#F1AB3E" stroke="none"/>
+
+      <!-- Tendril scrolls emanating toward center -->
+      <path d="M 28,2 C 40,-2 52,-14 62,-14 C 70,-14 74,-8 72,0 C 70,8 60,10 54,6 C 48,2 50,-6 56,-6"/>
+      <path d="M 38,12 C 48,16 60,20 74,18 C 82,16 86,8 80,4 C 76,0 68,4 70,10"/>
+      
+      <!-- Crest finial droplets -->
+      <circle cx="72" cy="-1" r="1.5" fill="#F1AB3E" stroke="none"/>
+    </g>
+
+    <!-- Connector scrolls between Left Paisley and Central Chinar Leaf -->
+    <path d="M 522,60 C 535,60 545,55 555,48 C 560,44 564,39 568,32"/>
+    <path d="M 522,60 C 535,60 545,65 555,72 C 560,76 564,81 568,88"/>
+    <circle cx="538" cy="60" r="2" fill="#F1AB3E" stroke="none"/>
+
+    <!-- ==================== CENTRAL CHINAR LEAF MOTIF ==================== -->
+    <!-- Center coordinate is (600, 58) -->
+    <g id="centralChinarGroup">
+      <!-- Outer Chinar Leaf Blade Outline (Iconic 5-lobed serrated Kashmiri Plane Leaf) -->
+      <!-- Symmetrical hand-carved silhouette with delicate lobes -->
+      <path d="M 600,12 
+               C 604,18 610,21 617,19 
+               C 614,24 618,28 626,29 
+               C 620,34 625,38 635,39 
+               C 628,43 632,48 642,50 
+               C 633,54 635,61 645,63 
+               C 636,66 636,73 642,78 
+               C 633,78 628,82 629,89 
+               C 622,86 617,89 616,95 
+               C 611,90 607,91 604,97 
+               C 602,99 601,101 600,102 
+               C 599,101 598,99 596,97 
+               C 593,91 589,90 584,95 
+               C 583,89 578,86 571,89 
+               C 572,82 567,78 558,78 
+               C 564,73 564,66 555,63 
+               C 565,61 567,54 558,50 
+               C 568,48 572,43 565,39 
+               C 575,38 580,34 574,29 
+               C 582,28 586,24 583,19 
+               C 590,21 596,18 600,12 Z"/>
+
+      <!-- Inner vein filigree radiating from central stem (in saffron #F1AB3E) -->
+      <!-- Secondary upper lateral veins -->
+      <path d="M 600,42 C 608,37 618,32 627,33"/>
+      <path d="M 600,42 C 592,37 582,32 573,33"/>
+      <!-- Main middle lateral veins (to prominent side lobes) -->
+      <path d="M 600,56 C 612,52 625,50 636,52"/>
+      <path d="M 600,56 C 588,52 575,50 564,52"/>
+      <!-- Lower lateral veins -->
+      <path d="M 600,72 C 612,70 624,73 632,77"/>
+      <path d="M 600,72 C 588,70 576,73 568,77"/>
+      <!-- Basal lobe veins -->
+      <path d="M 600,86 C 608,86 616,88 622,91"/>
+      <path d="M 600,86 C 592,86 584,88 578,91"/>
+
+      <!-- Sub-vein delicate carver's notches -->
+      <path d="M 614,48 C 618,44 624,42 628,42"/>
+      <path d="M 586,48 C 582,44 576,42 572,42"/>
+      <path d="M 616,67 C 622,65 627,64 633,65"/>
+      <path d="M 584,67 C 578,65 573,64 567,65"/>
+
+      <!-- Elegant central floral seed/drop in chinar crown -->
+      <circle cx="600" cy="27" r="2" fill="#F1AB3E" stroke="none"/>
+      <circle cx="600" cy="35" r="1.5" fill="#F1AB3E" stroke="none"/>
+    </g>
+
+    <!-- Connector scrolls between Central Chinar Leaf and Right Paisley -->
+    <path d="M 678,60 C 665,60 655,55 645,48 C 640,44 636,39 632,32"/>
+    <path d="M 678,60 C 665,60 655,65 645,72 C 640,76 636,81 632,88"/>
+    <circle cx="662" cy="60" r="2" fill="#F1AB3E" stroke="none"/>
+
+    <!-- ==================== RIGHT PAISLEY (BOTEH) & FILIGREE ==================== -->
+    <!-- Symmetrical reflection of left paisley group across x=600 -->
+    <g id="rightPaisleyGroup" transform="translate(750, 60) scale(-1, 1)">
+      <!-- Outer flourish connects rule line smoothly to paisley -->
+      <path d="M -90,0 C -60,0 -50,-8 -35,-8 C -20,-8 -12,0 0,0"/>
+      <path d="M -90,0 C -60,0 -50,8 -35,8 C -20,8 -12,0 0,0"/>
+      
+      <!-- Small flanking leaf buds along connector -->
+      <path d="M -55,-4 C -50,-12 -38,-12 -38,-4"/>
+      <path d="M -55,4 C -50,12 -38,12 -38,4"/>
+      <circle cx="-35" cy="0" r="2" fill="#F1AB3E" stroke="none"/>
+
+      <!-- Classic Kashmiri Boteh Body -->
+      <path d="M -22,12 
+               C -36,6 -40,-12 -34,-24 
+               C -28,-36 -12,-40 6,-32 
+               C 22,-24 38,-6 40,10 
+               C 42,24 30,34 16,35 
+               C 4,36 -12,28 -18,18 
+               C -22,12 -22,2 -16,-4 
+               C -10,-10 -2,-8 2,-2 
+               C 5,4 2,10 -3,11"/>
+
+      <!-- Inner Paisley Filigree -->
+      <path d="M -16,4 C -22,-6 -14,-22 2,-22 C 16,-22 24,-10 26,4 C 28,15 20,22 10,23 C 2,24 -6,18 -8,11"/>
+      
+      <!-- Inner decorative flower / rosette seeds -->
+      <circle cx="8" cy="4" r="2.5" fill="#F1AB3E" stroke="none"/>
+      <circle cx="16" cy="-8" r="2" fill="#F1AB3E" stroke="none"/>
+      <circle cx="4" cy="-12" r="1.8" fill="#F1AB3E" stroke="none"/>
+      <circle cx="-6" cy="-10" r="1.5" fill="#F1AB3E" stroke="none"/>
+      <circle cx="21" cy="14" r="1.8" fill="#F1AB3E" stroke="none"/>
+
+      <!-- Tendril scrolls emanating toward center -->
+      <path d="M 28,2 C 40,-2 52,-14 62,-14 C 70,-14 74,-8 72,0 C 70,8 60,10 54,6 C 48,2 50,-6 56,-6"/>
+      <path d="M 38,12 C 48,16 60,20 74,18 C 82,16 86,8 80,4 C 76,0 68,4 70,10"/>
+      
+      <!-- Crest finial droplets -->
+      <circle cx="72" cy="-1" r="1.5" fill="#F1AB3E" stroke="none"/>
+    </g>
+
+  </g>
+
+  <!-- ==================== CENTRAL CHINAR LEAF STEM ==================== -->
+  <!-- Strict requirement: "#38200E deep walnut for the central chinar leaf stem only" -->
+  <!-- Graceful carved wooden stem passing through chinar base with subtle terminal curl -->
+  <g id="chinarStem" fill="none" stroke="#38200E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Main stem traversing the leaf length down past the base -->
+    <path d="M 600,24 
+             L 600,82 
+             C 600,92 599,102 597,107 
+             C 595,111 590,113 586,110 
+             C 583,107 584,103 587,102 
+             C 590,101 592,103 591,105"/>
+  </g>
+</svg>

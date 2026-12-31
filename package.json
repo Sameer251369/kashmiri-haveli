@@ -1,0 +1,27 @@
+{
+  "name": "kashmiri-haveli",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Showcase website for The Kashmiri Haveli, a family-friendly Kashmiri restaurant at Barsoo, Awantipora.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/commissioner": "^6.0.2",
+    "@fontsource-variable/literata": "^6.0.3",
+    "@icons-pack/react-simple-icons": "^13.16.0",
+    "framer-motion": "^15.1.0",
+    "lucide-react": "^0.577.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^6.4.0",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.6"
+  }
+}
